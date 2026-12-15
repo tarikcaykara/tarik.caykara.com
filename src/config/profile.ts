@@ -7,8 +7,17 @@ export const profile = {
     "I work in crypto operations",
     "and build the tools that make it faster.",
   ],
-  intro:
-    "For over a year at a centralized crypto exchange I traced fund flows for colleagues and built internal tools for several teams, including a fund origin tracer and a predicted funding aggregator. For my own use I'm building tradedeck, a multi-exchange trading terminal. I'm looking for my next operations role at a crypto company.",
+  // The intro links tradedeck to its repository: text before the link, the link, text after.
+  intro: {
+    before:
+      "For over a year at a centralized crypto exchange I traced fund flows for colleagues and built internal tools for several teams, including a fund origin tracer and a predicted funding aggregator. For my own use I'm building ",
+    link: {
+      text: "tradedeck",
+      href: "https://github.com/tarikcaykara/tradedeck",
+    },
+    after:
+      ", a multi-exchange trading terminal. I'm looking for my next operations role at a crypto company.",
+  },
   networks: ["Ethereum", "BNB Chain", "TRON"],
   kit: {
     operations: {
@@ -42,7 +51,11 @@ export const profile = {
 } as const satisfies {
   role: string;
   headline: readonly [string, string];
-  intro: string;
+  intro: {
+    before: string;
+    link: { text: string; href: string };
+    after: string;
+  };
   networks: readonly string[];
   kit: {
     operations: {

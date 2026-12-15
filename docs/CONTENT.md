@@ -23,6 +23,7 @@ kaynaklardan gelir.
   internal tools for several teams, including a fund origin tracer and a predicted funding
   aggregator. For my own use I'm building tradedeck, a multi-exchange trading terminal. I'm looking
   for my next operations role at a crypto company.
+- Intro link: "tradedeck" in the intro links to https://github.com/tarikcaykara/tradedeck
 - Links: LinkedIn (https://www.linkedin.com/in/tarikcaykara/), GitHub
   (https://github.com/tarikcaykara), email (tarik@caykara.com)
 - Portrait: none. The "TC" monogram appears only in the favicon.
