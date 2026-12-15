@@ -49,7 +49,13 @@ const mailto = `mailto:${site.links.email}`;
       </div>
     </dl>
     <div class="q-hero__intro">
-      <p class="q-lead">{profile.intro}</p>
+      <p class="q-lead">
+        {profile.intro.before}
+        <a class="q-link" href={profile.intro.link.href}>
+          {profile.intro.link.text}
+        </a>
+        {profile.intro.after}
+      </p>
       <div class="q-actions">
         <a class="q-btn q-btn--primary" href={mailto}>
           {site.links.email}
