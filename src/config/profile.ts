@@ -9,12 +9,12 @@ export const profile = {
   ],
   intro:
     "For over a year at a centralized crypto exchange I traced fund flows for colleagues and built internal tools for several teams, including a fund origin tracer and a predicted funding aggregator. For my own use I'm building tradedeck, a multi-exchange trading terminal. I'm looking for my next operations role at a crypto company.",
-  chains: ["ERC20", "BEP20", "TRC20"],
+  networks: ["Ethereum", "BNB Chain", "TRON"],
   kit: {
     operations: {
       title: "Operations",
       rows: [
-        { label: "On-chain fund tracing", value: "ERC20, BEP20, TRC20" },
+        { label: "On-chain fund tracing", value: "Ethereum, BNB Chain, TRON" },
         { label: "Block explorers", value: "Etherscan, BscScan, Tronscan" },
         { label: "Perpetual futures", value: "funding rates, tick sizes" },
         { label: "Exchange campaign tooling", value: "emails, leaderboards" },
@@ -43,7 +43,7 @@ export const profile = {
   role: string;
   headline: readonly [string, string];
   intro: string;
-  chains: readonly string[];
+  networks: readonly string[];
   kit: {
     operations: {
       title: string;

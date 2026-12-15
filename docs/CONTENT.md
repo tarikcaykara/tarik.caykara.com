@@ -16,8 +16,8 @@ kaynaklardan gelir.
 
 - Name: Tarik Caykara (the header shows only the name, as a wordmark)
 - Role line: Crypto operations · Internal tools (Profile panel and share card)
-- Profile panel: Role, Last role (role · organization), Period (from Experience), Chains
-  (ERC20 · BEP20 · TRC20), Contact (email)
+- Profile panel: Role, Last role (role · organization), Period (from Experience), Networks
+  (Ethereum · BNB Chain · TRON), Contact (email)
 - Headline: I work in crypto operations and build the tools that make it faster.
 - Intro: For over a year at a centralized crypto exchange I traced fund flows for colleagues and built
   internal tools for several teams, including a fund origin tracer and a predicted funding
@@ -88,9 +88,9 @@ Earlier (2020–2022): software development, video editing and HR.
 
 ## Kit
 
-- Operations: On-chain fund tracing: ERC20, BEP20, TRC20; Block explorers: Etherscan, BscScan,
-  Tronscan; Perpetual futures: funding rates, tick sizes; Exchange campaign tooling: emails,
-  leaderboards
+- Operations: On-chain fund tracing: Ethereum, BNB Chain, TRON; Block explorers: Etherscan,
+  BscScan, Tronscan; Perpetual futures: funding rates, tick sizes; Exchange campaign tooling:
+  emails, leaderboards
 - Building tools: Python, TypeScript, Bun, Flask, React, Docker, SQLite, GitHub Actions
 
 ## Contact
