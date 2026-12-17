@@ -87,6 +87,28 @@ Earlier (2020–2022): software development, video editing and HR.
   (container image)
 - Link: https://github.com/tarikcaykara/predicted-funding-aggregator
 
+### FLOP Network health monitor
+
+- Kind: Open-source project
+- Problem: FLOP Network's public services report health only at a single point in time, and
+  nothing records what happened over time. When the RPC, the faucet or finality fails, a Testnet
+  participant cannot tell whether the cause is on their side or the network's, or whether it has
+  happened before.
+- Built: A read-only collector in Node.js and TypeScript, with one runtime dependency, that watches
+  FLOP Devnet and Testnet from the outside: one persistent WebSocket per network for new and
+  finalized heads, JSON-RPC probes behind a method allowlist, and GET-only probes of the faucet and
+  the explorer. Prometheus keeps the history and derives finality lag, head age and faucet
+  readiness, with 14 alert rules tested in promtool. A Grafana dashboard labels every signal as
+  measured, reported or derived, and the whole stack runs from one Docker Compose file.
+- Outcome: Released under the Apache-2.0 license as v0.1.0, with all 11 acceptance criteria checked
+  and their evidence in the release PR. A 146-hour run against the live networks stayed under every
+  limit: at most 0.174 requests per second per network against a 0.25 budget, 429 time series and
+  118.6 MB of collector memory.
+- Stack: TypeScript, Node.js, Prometheus, Grafana, Docker, GitHub Actions
+- Metrics: 146 h (against the live networks, every limit met); ≤ 0.174 req/s (per network, 0.25
+  budget)
+- Link: https://github.com/tarikcaykara/flop-watch
+
 ## Kit
 
 - Operations: On-chain fund tracing: Ethereum, BNB Chain, TRON; Block explorers: Etherscan,
